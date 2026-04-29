@@ -1,0 +1,90 @@
+{
+  "search_metadata": {
+    "id": "sample-001",
+    "status": "Success",
+    "engine": "google_jobs",
+    "google_jobs_url": "https://www.google.com/search?q=data+scientist&ibp=htl;jobs"
+  },
+  "search_parameters": {
+    "engine": "google_jobs",
+    "q": "data scientist",
+    "uule": "w+CAIQICINVW5pdGVkIFN0YXRlcw",
+    "hl": "en",
+    "gl": "us"
+  },
+  "jobs_results": [
+    {
+      "title": "Senior Data Scientist",
+      "company_name": "Capital One",
+      "location": "McLean, VA",
+      "via": "via LinkedIn",
+      "description": "Capital One is hiring a Senior Data Scientist to drive measurable business outcomes through advanced analytics, modeling, and storytelling. You will collaborate with engineering and product to ship production ML systems.",
+      "job_id": "sample-job-1",
+      "extensions": ["3 days ago", "Full-time", "$160K\u2013$210K a year"],
+      "detected_extensions": {
+        "posted_at": "3 days ago",
+        "schedule_type": "Full-time",
+        "salary": "$160K\u2013$210K a year"
+      }
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company_name": "Stripe",
+      "location": "San Francisco, CA",
+      "via": "via Greenhouse",
+      "description": "Join Stripe as a Machine Learning Engineer building large-scale fraud and risk models. Strong Python, distributed systems, and modern ML frameworks expected.",
+      "job_id": "sample-job-2",
+      "extensions": ["1 week ago", "Full-time", "$185K\u2013$260K a year"],
+      "detected_extensions": {
+        "posted_at": "1 week ago",
+        "schedule_type": "Full-time",
+        "salary": "$185K\u2013$260K a year"
+      }
+    },
+    {
+      "title": "Data Analyst",
+      "company_name": "Target",
+      "location": "Minneapolis, MN",
+      "via": "via Indeed",
+      "description": "Target is looking for a Data Analyst to partner with merchandising and supply-chain teams to surface insights from petabytes of retail data.",
+      "job_id": "sample-job-3",
+      "extensions": ["Just posted", "Full-time"],
+      "detected_extensions": {
+        "posted_at": "Just posted",
+        "schedule_type": "Full-time"
+      }
+    },
+    {
+      "title": "Research Scientist (AI/ML)",
+      "company_name": "Anthropic",
+      "location": "Anywhere",
+      "via": "via company website",
+      "description": "Anthropic is hiring a Research Scientist to work on alignment, safety, and scaling. Research publications and strong ML fundamentals required.",
+      "job_id": "sample-job-4",
+      "extensions": ["5 days ago", "Full-time", "$240K\u2013$320K a year", "Work from home"],
+      "detected_extensions": {
+        "posted_at": "5 days ago",
+        "schedule_type": "Full-time",
+        "salary": "$240K\u2013$320K a year",
+        "work_from_home": true
+      }
+    },
+    {
+      "title": "Data Engineer",
+      "company_name": "Databricks",
+      "location": "Seattle, WA",
+      "via": "via Workday",
+      "description": "Databricks seeks a Data Engineer to scale our lakehouse platform. Spark, SQL, and cloud experience required.",
+      "job_id": "sample-job-5",
+      "extensions": ["2 weeks ago", "Full-time", "$53.85\u2013$84.13 an hour"],
+      "detected_extensions": {
+        "posted_at": "2 weeks ago",
+        "schedule_type": "Full-time",
+        "salary": "$53.85\u2013$84.13 an hour"
+      }
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "fakeTokenForExampleOnly"
+  }
+}

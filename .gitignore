@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.api-keys.json
+.env
+
+# scratch + executed-notebook artifacts
+*.executed.ipynb
+
+# Tableau working files
+*.twbx.bak
